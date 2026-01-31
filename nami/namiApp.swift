@@ -11,7 +11,7 @@ import SwiftUI
 struct namiApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            NamiView()
         }
     }
 }
